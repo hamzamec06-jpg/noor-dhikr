@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نور الذكر</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <h1>نور الذكر</h1>
+        <p>سبحة • أذكار • أدعية</p>
+      </div>
+      <button type="button" class="icon-btn" id="themeToggle">🌙 ليلي</button>
+    </div>
+
+    <div class="tabs">
+      <button type="button" class="tab-btn active" data-panel="tasbeeh">السبحة</button>
+      <button type="button" class="tab-btn" data-panel="azkar">الأذكار</button>
+      <button type="button" class="tab-btn" data-panel="duaa">الأدعية</button>
+    </div>
+
+    <section id="panel-tasbeeh" class="panel active">
+      <div class="card" id="tasbeehCard">
+        <div class="chips" id="zekrChips"></div>
+        <div class="goal-bar">
+          <span>الهدف:</span>
+          <button type="button" class="goal-pill active" data-goal="33">33</button>
+          <button type="button" class="goal-pill" data-goal="100">100</button>
+          <button type="button" class="goal-pill" data-goal="0">مفتوح</button>
+        </div>
+        <h2 class="zekr-heading" id="activeZekrTitle">سبحان الله</h2>
+        <div class="progress-wrap"><div class="progress-fill" id="progressBar"></div></div>
+        <div class="counter-num" id="tasbeehCount">0</div>
+        <div class="status-note" id="tasbeehNote"></div>
+        <button type="button" class="tasbeeh-cta" id="tasbeehBtn">اضغط للتسبيح</button>
+        <div class="actions-row">
+          <button type="button" class="soft-btn" id="resetTasbeehBtn">تصفير</button>
+          <label><input type="checkbox" id="autoNextCheck" checked> انتقال تلقائي</label>
+        </div>
+      </div>
+      <div class="card add-form">
+        <input type="text" id="customZekrInput" placeholder="أضف ذكراً جديداً...">
+        <button type="button" id="addZekrBtn">إضافة</button>
+      </div>
+    </section>
+
+    <section id="panel-azkar" class="panel">
+      <div class="sub-filter">
+        <button type="button" class="active" id="filterMorning">الصباح</button>
+        <button type="button" id="filterEvening">المساء</button>
+      </div>
+      <div id="azkarContainer"></div>
+      <button type="button" class="soft-btn" id="resetAzkarBtn">إعادة ضبط الأذكار</button>
+    </section>
+
+    <section id="panel-duaa" class="panel">
+      <div id="duaaContainer"></div>
+      <button type="button" class="soft-btn" id="resetDuaaBtn">إعادة ضبط الأدعية</button>
+    </section>
+  </div>
+
+  <div class="toast" id="toastBox"></div>
+  <script src="app.js"></script>
+  <script src="data.js"></script>
+<script src="app.js"></script>
+    <footer style="text-align:center;padding:12px 8px;font-size:13px;opacity:0.8;">
+    إعداد وتطوير:  HAMZA MEC
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</body>
+</html>
